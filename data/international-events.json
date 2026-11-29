@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T03:53:50.234706Z",
+  "updatedAt": "2026-11-29T03:02:08.525444Z",
   "timezone": "Asia/Taipei",
   "coverage": {
     "start": "2026-11-23",
@@ -921,6 +921,20 @@
       "uri": "https://wallstreetcn.com/calendar"
     },
     {
+      "id": "15873",
+      "date": "2026-11-30",
+      "time": "00:00",
+      "country": "CN",
+      "importance": 3,
+      "title": "华为周跃峰：昇腾950智算集群将面向海外市场全面提供服务",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
       "id": "15864",
       "date": "2026-11-30",
       "time": "00:00",
@@ -1033,6 +1047,20 @@
       "uri": "https://wallstreetcn.com/calendar/CN151359/overview"
     },
     {
+      "id": "15878",
+      "date": "2026-11-30",
+      "time": "09:30",
+      "country": "CN",
+      "importance": 3,
+      "title": "11月30日当周A股解禁市值逾430亿元",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
       "id": "1599743",
       "date": "2026-11-30",
       "time": "09:30",
@@ -1059,6 +1087,34 @@
       "previous": "49.7",
       "unit": "",
       "uri": "https://wallstreetcn.com/calendar/CN151360/overview"
+    },
+    {
+      "id": "15880",
+      "date": "2026-11-30",
+      "time": "12:02",
+      "country": "US",
+      "importance": 4,
+      "title": "亚马逊AWS技术大会",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
+      "id": "15879",
+      "date": "2026-11-30",
+      "time": "12:02",
+      "country": "US",
+      "importance": 4,
+      "title": "英伟达GTC华盛顿特区大会",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
     },
     {
       "id": "1599769",
@@ -1215,6 +1271,20 @@
       "uri": "https://wallstreetcn.com/calendar"
     },
     {
+      "id": "15874",
+      "date": "2026-12-01",
+      "time": "12:02",
+      "country": "US",
+      "importance": 3,
+      "title": "英伟达将参加瑞银集团科技与AI活动",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
       "id": "1599798",
       "date": "2026-12-01",
       "time": "22:45",
@@ -1311,6 +1381,20 @@
       "previous": "75.2",
       "unit": "",
       "uri": "https://wallstreetcn.com/calendar/US151134/overview"
+    },
+    {
+      "id": "15876",
+      "date": "2026-12-02",
+      "time": "12:02",
+      "country": "CN",
+      "importance": 3,
+      "title": "李强将与全球主要国际经济组织负责人举行“1+10”对话会",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
     },
     {
       "id": "15869",
