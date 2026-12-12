@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:34:11.293722Z",
+  "updatedAt": "2026-12-12T11:51:31.907484Z",
   "timezone": "Asia/Taipei",
   "coverage": {
     "start": "2026-12-07",
@@ -1096,7 +1096,7 @@
       "importance": 2,
       "title": "石油钻井数",
       "category": "macro",
-      "actual": "",
+      "actual": "472",
       "forecast": "",
       "previous": "470",
       "unit": "",
