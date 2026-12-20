@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:16:47.577933Z",
+  "updatedAt": "2026-12-20T00:56:06.370937Z",
   "timezone": "Asia/Taipei",
   "coverage": {
     "start": "2026-12-14",
@@ -1313,20 +1313,6 @@
       "uri": "https://wallstreetcn.com/calendar"
     },
     {
-      "id": "15982",
-      "date": "2026-12-18",
-      "time": "12:02",
-      "country": "US",
-      "importance": 4,
-      "title": "美国参议院12月18日休会，MATCH芯片法案表决窗口关闭",
-      "category": "macro",
-      "actual": "",
-      "forecast": "",
-      "previous": "",
-      "unit": "",
-      "uri": "https://wallstreetcn.com/calendar"
-    },
-    {
       "id": "15995",
       "date": "2026-12-18",
       "time": "12:02",
@@ -1462,7 +1448,7 @@
       "category": "macro",
       "actual": "476",
       "forecast": "",
-      "previous": "",
+      "previous": "472",
       "unit": "",
       "uri": "https://wallstreetcn.com/calendar/US141129/overview"
     },
@@ -1531,7 +1517,7 @@
       "title": "12月一年期贷款市场报价利率(LPR)",
       "category": "macro",
       "actual": "",
-      "forecast": "3",
+      "forecast": "",
       "previous": "3",
       "unit": "%",
       "uri": "https://wallstreetcn.com/calendar/CN191480/overview"
@@ -1545,7 +1531,7 @@
       "title": "12月五年期贷款市场报价利率(LPR)",
       "category": "macro",
       "actual": "",
-      "forecast": "3.5",
+      "forecast": "",
       "previous": "3.5",
       "unit": "%",
       "uri": "https://wallstreetcn.com/calendar/CN191481/overview"
@@ -1565,12 +1551,54 @@
       "uri": "https://wallstreetcn.com/calendar/US151152/overview"
     },
     {
+      "id": "16078",
+      "date": "2026-12-21",
+      "time": "22:30",
+      "country": "US",
+      "importance": 2,
+      "title": "标普500季度调整生效，Cheniere Energy、Roivant Sciences纳入指数",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
+      "id": "15982",
+      "date": "2026-12-22",
+      "time": "05:00",
+      "country": "US",
+      "importance": 4,
+      "title": "美国众议院表决MATCH、Chip Security、AI OVERWATCH等四项出口管制法案",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
       "id": "15998",
       "date": "2026-12-22",
       "time": "06:00",
       "country": "US",
       "importance": 3,
       "title": "美国众议院司法委员会要求SpaceX、QTS答复数据中心保密协议质询",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
+      "id": "16080",
+      "date": "2026-12-22",
+      "time": "09:00",
+      "country": "CN",
+      "importance": 2,
+      "title": "GAIC全球人工智能大会深圳峰会举行",
       "category": "macro",
       "actual": "",
       "forecast": "",
@@ -1601,7 +1629,7 @@
       "title": "12月谘商会消费者信心指数",
       "category": "macro",
       "actual": "",
-      "forecast": "102",
+      "forecast": "101.8",
       "previous": "103.3",
       "unit": "",
       "uri": "https://wallstreetcn.com/calendar/US151146/overview"
@@ -1649,6 +1677,48 @@
       "uri": "https://wallstreetcn.com/calendar/US151158/overview"
     },
     {
+      "id": "16075",
+      "date": "2026-12-23",
+      "time": "02:00",
+      "country": "US",
+      "importance": 1,
+      "title": "美国财政部续发20年期国债130亿美元",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
+      "id": "16065",
+      "date": "2026-12-23",
+      "time": "05:00",
+      "country": "US",
+      "importance": 3,
+      "title": "以色列新总理艾森科特首次会晤特朗普",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
+      "id": "16072",
+      "date": "2026-12-23",
+      "time": "07:50",
+      "country": "JP",
+      "importance": 2,
+      "title": "日本央行公布10月会议纪要",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
       "id": "1600192",
       "date": "2026-12-23",
       "time": "21:30",
@@ -1685,7 +1755,7 @@
       "title": "11月PCE物价指数环比",
       "category": "macro",
       "actual": "",
-      "forecast": "0.1",
+      "forecast": "0",
       "previous": "0.3",
       "unit": "%",
       "uri": "https://wallstreetcn.com/calendar/US111046/overview"
@@ -1741,7 +1811,7 @@
       "title": "11月扣除运输类耐用品订单环比初值",
       "category": "macro",
       "actual": "",
-      "forecast": "0.5",
+      "forecast": "0.4",
       "previous": "0.5",
       "unit": "%",
       "uri": "https://wallstreetcn.com/calendar/US141106/overview"
@@ -1755,7 +1825,7 @@
       "title": "11月扣除飞机非国防资本耐用品订单环比初值",
       "category": "macro",
       "actual": "",
-      "forecast": "0.5",
+      "forecast": "0.6",
       "previous": "1.2",
       "unit": "%",
       "uri": "https://wallstreetcn.com/calendar/US141109/overview"
@@ -1867,7 +1937,7 @@
       "title": "11月新屋销售环比",
       "category": "macro",
       "actual": "",
-      "forecast": "",
+      "forecast": "-5.2",
       "previous": "14.2",
       "unit": "%",
       "uri": "https://wallstreetcn.com/calendar/US161170/overview"
@@ -1882,7 +1952,7 @@
       "category": "macro",
       "actual": "",
       "forecast": "",
-      "previous": "",
+      "previous": "-207.4",
       "unit": "万桶",
       "uri": "https://wallstreetcn.com/calendar/US141126/overview"
     },
@@ -1896,7 +1966,7 @@
       "category": "macro",
       "actual": "",
       "forecast": "",
-      "previous": "",
+      "previous": "-25.7",
       "unit": "万桶",
       "uri": "https://wallstreetcn.com/calendar/US141127/overview"
     },
@@ -1910,7 +1980,7 @@
       "category": "macro",
       "actual": "",
       "forecast": "",
-      "previous": "",
+      "previous": "310.9",
       "unit": "万桶",
       "uri": "https://wallstreetcn.com/calendar/US141124/overview"
     },
@@ -1924,7 +1994,7 @@
       "category": "macro",
       "actual": "",
       "forecast": "",
-      "previous": "",
+      "previous": "63.7",
       "unit": "万桶",
       "uri": "https://wallstreetcn.com/calendar/US141123/overview"
     },
@@ -1957,6 +2027,20 @@
       "uri": "https://wallstreetcn.com/calendar"
     },
     {
+      "id": "1605621",
+      "date": "2026-12-24",
+      "time": "01:00",
+      "country": "US",
+      "importance": 2,
+      "title": "EIA天然气库存变动(亿立方英尺)",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "亿立方英尺",
+      "uri": "https://wallstreetcn.com/calendar/US141125/overview"
+    },
+    {
       "id": "1605460",
       "date": "2026-12-24",
       "time": "02:00",
@@ -1971,6 +2055,20 @@
       "uri": "https://wallstreetcn.com/calendar/US141129/overview"
     },
     {
+      "id": "16076",
+      "date": "2026-12-24",
+      "time": "02:00",
+      "country": "US",
+      "importance": 1,
+      "title": "美国财政部续发5年期TIPS 240亿美元",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
       "id": "1600203",
       "date": "2026-12-24",
       "time": "09:00",
@@ -1983,6 +2081,20 @@
       "previous": "2.95",
       "unit": "%",
       "uri": "https://wallstreetcn.com/calendar/CN191478/overview"
+    },
+    {
+      "id": "16064",
+      "date": "2026-12-24",
+      "time": "12:02",
+      "country": "JP",
+      "importance": 3,
+      "title": "日本央行行长植田和男加息会议后首次讲话",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
     },
     {
       "id": "1600206",
@@ -2013,20 +2125,6 @@
       "uri": "https://wallstreetcn.com/calendar/US121056/overview"
     },
     {
-      "id": "1605621",
-      "date": "2026-12-24",
-      "time": "23:30",
-      "country": "US",
-      "importance": 2,
-      "title": "EIA天然气库存变动(亿立方英尺)",
-      "category": "macro",
-      "actual": "",
-      "forecast": "",
-      "previous": "",
-      "unit": "亿立方英尺",
-      "uri": "https://wallstreetcn.com/calendar/US141125/overview"
-    },
-    {
       "id": "16006",
       "date": "2026-12-25",
       "time": "00:00",
@@ -2049,7 +2147,7 @@
       "title": "11月失业率",
       "category": "macro",
       "actual": "",
-      "forecast": "",
+      "forecast": "2.4",
       "previous": "2.4",
       "unit": "%",
       "uri": "https://wallstreetcn.com/calendar/JP121749/overview"
@@ -2063,7 +2161,7 @@
       "title": "11月求才求职比",
       "category": "macro",
       "actual": "",
-      "forecast": "",
+      "forecast": "1.19",
       "previous": "1.19",
       "unit": "",
       "uri": "https://wallstreetcn.com/calendar/JP121754/overview"
@@ -2077,7 +2175,7 @@
       "title": "12月东京CPI(除生鲜食品)同比",
       "category": "macro",
       "actual": "",
-      "forecast": "",
+      "forecast": "3.2",
       "previous": "2.9",
       "unit": "%",
       "uri": "https://wallstreetcn.com/calendar/JP111740/overview"
@@ -2091,7 +2189,7 @@
       "title": "12月东京CPI(除生鲜食品及能源)同比",
       "category": "macro",
       "actual": "",
-      "forecast": "",
+      "forecast": "2.7",
       "previous": "2.5",
       "unit": "%",
       "uri": "https://wallstreetcn.com/calendar/JP111741/overview"
@@ -2105,7 +2203,7 @@
       "title": "12月东京CPI同比",
       "category": "macro",
       "actual": "",
-      "forecast": "",
+      "forecast": "3.1",
       "previous": "2.8",
       "unit": "%",
       "uri": "https://wallstreetcn.com/calendar/JP111739/overview"
