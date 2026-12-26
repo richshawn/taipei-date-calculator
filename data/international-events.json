@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:33:31.474010Z",
+  "updatedAt": "2026-12-26T02:19:54.084873Z",
   "timezone": "Asia/Taipei",
   "coverage": {
     "start": "2026-12-21",
@@ -634,7 +634,7 @@
       "importance": 2,
       "title": "11月Swift人民币在全球支付中占比",
       "category": "macro",
-      "actual": "",
+      "actual": "2.94",
       "forecast": "",
       "previous": "2.95",
       "unit": "%",
@@ -823,6 +823,20 @@
       "uri": "https://wallstreetcn.com/calendar"
     },
     {
+      "id": "16121",
+      "date": "2026-12-28",
+      "time": "00:00",
+      "country": "CN",
+      "importance": 3,
+      "title": "金融法草案提请全国人大常委会三审，拟加强金融消费者与投资者保护",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
       "id": "1600221",
       "date": "2026-12-28",
       "time": "07:50",
@@ -969,6 +983,20 @@
       "country": "CN",
       "importance": 4,
       "title": "摩尔线程MUSA开发者大会（MDC 2026）在北京举行",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
+      "id": "16123",
+      "date": "2026-12-29",
+      "time": "09:00",
+      "country": "CN",
+      "importance": 2,
+      "title": "合流·2026极新具身智能创新论坛在北京举行",
       "category": "macro",
       "actual": "",
       "forecast": "",
@@ -1347,6 +1375,20 @@
       "country": "US",
       "importance": 3,
       "title": "亚马逊将从2027年起推出移动Alexa智能设备",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
+      "id": "16125",
+      "date": "2027-01-02",
+      "time": "00:00",
+      "country": "US",
+      "importance": 4,
+      "title": "特朗普表示将签署《2026年出口管制现代化法案》，10天签署期限至1月2日",
       "category": "macro",
       "actual": "",
       "forecast": "",
