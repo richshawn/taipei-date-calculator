@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:19:54.084873Z",
+  "updatedAt": "2026-12-27T01:29:39.316540Z",
   "timezone": "Asia/Taipei",
   "coverage": {
     "start": "2026-12-21",
@@ -977,6 +977,34 @@
       "uri": "https://wallstreetcn.com/calendar/US151155/overview"
     },
     {
+      "id": "16129",
+      "date": "2026-12-29",
+      "time": "00:00",
+      "country": "CN",
+      "importance": 3,
+      "title": "中金所、上期所、广期所：有价证券充抵保证金手续费归零，国债折扣升至90%",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
+      "id": "16130",
+      "date": "2026-12-29",
+      "time": "02:00",
+      "country": "US",
+      "importance": 2,
+      "title": "美国财政部拍卖2、5、7年期国债合计1830亿美元",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
       "id": "16087",
       "date": "2026-12-29",
       "time": "09:00",
@@ -1313,6 +1341,20 @@
       "uri": "https://wallstreetcn.com/calendar"
     },
     {
+      "id": "16132",
+      "date": "2027-01-01",
+      "time": "00:00",
+      "country": "CN",
+      "importance": 2,
+      "title": "光伏组件与逆变器强制能效国标GB 47834—2026实施",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
       "id": "16105",
       "date": "2027-01-01",
       "time": "00:00",
@@ -1347,6 +1389,34 @@
       "country": "CN",
       "importance": 2,
       "title": "小米YU7 GT售价2027年1月1日0点起上调至40.99万元起",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
+      "id": "16131",
+      "date": "2027-01-01",
+      "time": "00:00",
+      "country": "CN",
+      "importance": 2,
+      "title": "平潭“一线”放开、“二线”管住税收政策实施",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
+      "id": "16126",
+      "date": "2027-01-01",
+      "time": "00:00",
+      "country": "US",
+      "importance": 2,
+      "title": "德州仪器（TI）新价格2027年1月1日起执行",
       "category": "macro",
       "actual": "",
       "forecast": "",
