@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:08:13.545422Z",
+  "updatedAt": "2026-12-29T04:13:02.966826Z",
   "timezone": "Asia/Taipei",
   "coverage": {
     "start": "2026-12-28",
@@ -130,7 +130,7 @@
       "importance": 2,
       "title": "11月商品贸易帐(亿美元)",
       "category": "macro",
-      "actual": "",
+      "actual": "-1627",
       "forecast": "-1464",
       "previous": "-1495",
       "unit": "亿美元",
@@ -144,7 +144,7 @@
       "importance": 2,
       "title": "11月批发库存环比初值",
       "category": "macro",
-      "actual": "",
+      "actual": "0.2",
       "forecast": "0.7",
       "previous": "1",
       "unit": "%",
@@ -158,7 +158,7 @@
       "importance": 2,
       "title": "11月零售库存环比",
       "category": "macro",
-      "actual": "",
+      "actual": "-0.1",
       "forecast": "0.5",
       "previous": "0.8",
       "unit": "%",
@@ -172,7 +172,7 @@
       "importance": 2,
       "title": "12月达拉斯联储商业活动指数",
       "category": "macro",
-      "actual": "",
+      "actual": "-1.9",
       "forecast": "5.3",
       "previous": "6.8",
       "unit": "",
@@ -271,7 +271,7 @@
       "title": "10月S&P/CS20座大城市季调后房价指数环比",
       "category": "macro",
       "actual": "",
-      "forecast": "0.05",
+      "forecast": "0.03",
       "previous": "0.13",
       "unit": "%",
       "uri": "https://wallstreetcn.com/calendar/US161194/overview"
@@ -495,7 +495,7 @@
       "title": "续请失业救济人数(万人)",
       "category": "macro",
       "actual": "",
-      "forecast": "",
+      "forecast": "166",
       "previous": "165.2",
       "unit": "万人",
       "uri": "https://wallstreetcn.com/calendar/US121056/overview"
@@ -817,7 +817,7 @@
       "title": "12月ISM制造业指数",
       "category": "macro",
       "actual": "",
-      "forecast": "55",
+      "forecast": "55.1",
       "previous": "55.4",
       "unit": "",
       "uri": "https://wallstreetcn.com/calendar/US151132/overview"
@@ -831,7 +831,7 @@
       "title": "11月JOLTS职位空缺(万人)",
       "category": "macro",
       "actual": "",
-      "forecast": "761.5",
+      "forecast": "763",
       "previous": "773.9",
       "unit": "万人",
       "uri": "https://wallstreetcn.com/calendar/US121074/overview"
@@ -985,7 +985,7 @@
       "title": "12月ADP就业人数变动(万人)",
       "category": "macro",
       "actual": "",
-      "forecast": "",
+      "forecast": "4.3",
       "previous": "7.6",
       "unit": "万人",
       "uri": "https://wallstreetcn.com/calendar/US121065/overview"
@@ -1209,7 +1209,7 @@
       "title": "贸易帐(亿美元)",
       "category": "macro",
       "actual": "",
-      "forecast": "-1150",
+      "forecast": "-1131",
       "previous": "-1203",
       "unit": "亿美元",
       "uri": "https://wallstreetcn.com/calendar/US131079/overview"
@@ -1223,7 +1223,7 @@
       "title": "12月ISM非制造业指数",
       "category": "macro",
       "actual": "",
-      "forecast": "55.1",
+      "forecast": "55.2",
       "previous": "55.8",
       "unit": "",
       "uri": "https://wallstreetcn.com/calendar/US151138/overview"
@@ -1335,8 +1335,8 @@
       "title": "12月非农就业人口变动(万人)",
       "category": "macro",
       "actual": "",
-      "forecast": "",
-      "previous": "",
+      "forecast": "7",
+      "previous": "-0.6",
       "unit": "万人",
       "uri": "https://wallstreetcn.com/calendar/US121058/overview"
     },
@@ -1391,7 +1391,7 @@
       "title": "平均每周工时(小时)",
       "category": "macro",
       "actual": "",
-      "forecast": "",
+      "forecast": "34.4",
       "previous": "34.4",
       "unit": "小时",
       "uri": "https://wallstreetcn.com/calendar/US121069/overview"
@@ -1433,7 +1433,7 @@
       "title": "私营部门就业人口变动(万人)",
       "category": "macro",
       "actual": "",
-      "forecast": "8.8",
+      "forecast": "7",
       "previous": "0.6",
       "unit": "万人",
       "uri": "https://wallstreetcn.com/calendar/US121060/overview"
@@ -1448,7 +1448,7 @@
       "category": "macro",
       "actual": "",
       "forecast": "",
-      "previous": "",
+      "previous": "0.2",
       "unit": "%",
       "uri": "https://wallstreetcn.com/calendar/US141115/overview"
     },
@@ -1461,7 +1461,7 @@
       "title": "密歇根大学消费者信心指数",
       "category": "macro",
       "actual": "",
-      "forecast": "54",
+      "forecast": "54.5",
       "previous": "56.4",
       "unit": "",
       "uri": "https://wallstreetcn.com/calendar/US151149/overview"
@@ -1517,10 +1517,38 @@
       "title": "消费信贷变动(亿美元)",
       "category": "macro",
       "actual": "",
-      "forecast": "",
+      "forecast": "90",
       "previous": "61.54",
       "unit": "亿美元",
       "uri": "https://wallstreetcn.com/calendar/US191240/overview"
+    },
+    {
+      "id": "1615714",
+      "date": "2027-01-09",
+      "time": "09:30",
+      "country": "CN",
+      "importance": 3,
+      "title": "12月CPI同比",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "0.6",
+      "unit": "%",
+      "uri": "https://wallstreetcn.com/calendar/CN111275/overview"
+    },
+    {
+      "id": "1615713",
+      "date": "2027-01-09",
+      "time": "09:30",
+      "country": "CN",
+      "importance": 3,
+      "title": "12月PPI同比",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "5.3",
+      "unit": "%",
+      "uri": "https://wallstreetcn.com/calendar/CN111291/overview"
     },
     {
       "id": "1614532",
