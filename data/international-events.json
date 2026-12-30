@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:13:02.966826Z",
+  "updatedAt": "2026-12-30T02:41:03.040662Z",
   "timezone": "Asia/Taipei",
   "coverage": {
     "start": "2026-12-28",
@@ -256,7 +256,7 @@
       "importance": 2,
       "title": "10月FHFA房价指数环比",
       "category": "macro",
-      "actual": "",
+      "actual": "-0.6",
       "forecast": "0.1",
       "previous": "0",
       "unit": "%",
@@ -270,7 +270,7 @@
       "importance": 2,
       "title": "10月S&P/CS20座大城市季调后房价指数环比",
       "category": "macro",
-      "actual": "",
+      "actual": "0.17",
       "forecast": "0.03",
       "previous": "0.13",
       "unit": "%",
@@ -284,7 +284,7 @@
       "importance": 2,
       "title": "10月S&P/CS20座大城市房价指数同比",
       "category": "macro",
-      "actual": "",
+      "actual": "2.45",
       "forecast": "2.4",
       "previous": "2.56",
       "unit": "%",
