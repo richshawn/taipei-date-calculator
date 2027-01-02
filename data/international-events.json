@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:44:02.177941Z",
+  "updatedAt": "2027-01-02T02:41:37.774041Z",
   "timezone": "Asia/Taipei",
   "coverage": {
     "start": "2026-12-28",
@@ -543,6 +543,20 @@
       "uri": "https://wallstreetcn.com/calendar"
     },
     {
+      "id": "16147",
+      "date": "2027-01-01",
+      "time": "00:00",
+      "country": "CN",
+      "importance": 3,
+      "title": "《2027年关税调整方案》实施",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
       "id": "15054",
       "date": "2027-01-01",
       "time": "00:00",
@@ -563,6 +577,20 @@
       "country": "US",
       "importance": 3,
       "title": "德州仪器再次向客户发出涨价通知，2027年1月1日起执行新价格",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
+      "id": "16146",
+      "date": "2027-01-01",
+      "time": "00:00",
+      "country": "US",
+      "importance": 3,
+      "title": "美国对精炼铜征收15%关税生效",
       "category": "macro",
       "actual": "",
       "forecast": "",
@@ -725,6 +753,20 @@
       "uri": "https://wallstreetcn.com/calendar"
     },
     {
+      "id": "16157",
+      "date": "2027-01-04",
+      "time": "06:00",
+      "country": "CN",
+      "importance": 2,
+      "title": "2027年度育儿补贴申领开放",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
       "id": "1605846",
       "date": "2027-01-04",
       "time": "08:30",
@@ -809,6 +851,20 @@
       "uri": "https://wallstreetcn.com/calendar"
     },
     {
+      "id": "16158",
+      "date": "2027-01-05",
+      "time": "14:30",
+      "country": "CN",
+      "importance": 3,
+      "title": "华为nova 17系列及全场景新品发布会",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
       "id": "1614035",
       "date": "2027-01-05",
       "time": "23:00",
@@ -879,11 +935,25 @@
       "uri": "https://wallstreetcn.com/calendar/US151134/overview"
     },
     {
+      "id": "16149",
+      "date": "2027-01-06",
+      "time": "00:00",
+      "country": "US",
+      "importance": 3,
+      "title": "美众议院就古巴战争权力决议表决",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
       "id": "16089",
       "date": "2027-01-06",
       "time": "02:00",
       "country": "US",
-      "importance": 3,
+      "importance": 4,
       "title": "AMD在CES 2027举行新品发布会",
       "category": "macro",
       "actual": "",
@@ -911,7 +981,7 @@
       "date": "2027-01-06",
       "time": "07:00",
       "country": "US",
-      "importance": 3,
+      "importance": 4,
       "title": "英特尔在CES 2027举行全球旗舰活动并发表主题演讲",
       "category": "macro",
       "actual": "",
@@ -989,6 +1059,20 @@
       "previous": "7.6",
       "unit": "万人",
       "uri": "https://wallstreetcn.com/calendar/US121065/overview"
+    },
+    {
+      "id": "16164",
+      "date": "2027-01-06",
+      "time": "21:30",
+      "country": "US",
+      "importance": 2,
+      "title": "里奇蒙德联储主席巴尔金发表讲话",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
     },
     {
       "id": "1605859",
@@ -1109,6 +1193,20 @@
       "country": "US",
       "importance": 3,
       "title": "CES 2027在拉斯维加斯开幕（1月6—9日）",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
+    },
+    {
+      "id": "16165",
+      "date": "2027-01-07",
+      "time": "02:00",
+      "country": "US",
+      "importance": 2,
+      "title": "旧金山联储主席戴利发表讲话",
       "category": "macro",
       "actual": "",
       "forecast": "",
@@ -1493,6 +1591,20 @@
       "previous": "58.7",
       "unit": "",
       "uri": "https://wallstreetcn.com/calendar/US151151/overview"
+    },
+    {
+      "id": "16162",
+      "date": "2027-01-09",
+      "time": "00:00",
+      "country": "CN",
+      "importance": 2,
+      "title": "国内成品油开启新一轮调价窗口",
+      "category": "macro",
+      "actual": "",
+      "forecast": "",
+      "previous": "",
+      "unit": "",
+      "uri": "https://wallstreetcn.com/calendar"
     },
     {
       "id": "1605462",
